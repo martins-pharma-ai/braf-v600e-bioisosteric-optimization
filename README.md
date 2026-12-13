@@ -1,4 +1,4 @@
-# Structure-Based Discovery and Bioisosteric Optimization of Natural Product-Derived Compounds Targeting BRAF V600E
+# Computational Discovery and Bioisosteric Optimization of Natural Product-Derived Compounds Targeting BRAF V600E
 
 ## 1. Project Overview
 
