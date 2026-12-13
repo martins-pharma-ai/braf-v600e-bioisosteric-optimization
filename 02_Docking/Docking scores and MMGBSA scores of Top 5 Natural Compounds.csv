@@ -1,0 +1,7 @@
+Compounds,Docking score (kcal/mol),MM/GBSA (kcal/mol),SMILES
+LEAD 1,-9.133,-66.73,COc1cc(C=CC=CC(=O)CCc2ccc(O)c(OC)c2)ccc1O
+LEAD 2,-9.095,-56.59,O=c1c2cc(O)c(O)cc2oc2cc(O)c(O)cc12
+LEAD 3,-8.979,-67.72,C=CC(C)(C)c1c(O)cc(O)c2c(=O)c(O)c(-c3cc(O)c(O)c(CC=C(C)C)c3)oc12
+LEAD 4,-8.845,-48.1,COc1ccc2oc3c(OC)c(O)cc(O)c3c(=O)c2c1O
+LEAD 5,-8.826,-33.74,CC(O)CC1OC1C=CC=Cc1cc2c(Cl)c(O)cc(O)c2c(=O)o1
+CO-CRYSTALLIZED LIGAND (,-13.21,-95.04,c1c(F)ccc(F)c1S(=O)(=O)Nc(ccc2)c(F)c2-c3nc([C@@H]4COCCN4)sc3-c5nc(N)ncc5

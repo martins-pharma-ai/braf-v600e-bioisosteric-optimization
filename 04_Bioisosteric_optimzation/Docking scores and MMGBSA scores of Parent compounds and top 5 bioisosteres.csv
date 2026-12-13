@@ -1,0 +1,7 @@
+Compound,docking score (kcal/mol),RuleOfFive,MMGBSA dG Bind (?kcal/mol),SMILES
+Parent Lead,-9.133,0,-66.73,COc1cc(C=CC=CC(=O)CCc2ccc(O)c(OC)c2)ccc1O
+Analogue 8,-10.437,0,-69.1,n1cc(O)c(OC)nc1CCC(=O)/C=C\C=C/c2cc(OC)c(O)cc2
+Analogue 13,-10.166,0,-71.89,COc1cc(sc1O)CCC(=O)/C=C\C=C/c2cc(OC)c(O)cc2
+Analogue 10,-10.16,0,-59.02,O=c1[nH]nc(cc1OC)/C=C\C=C/C(=O)CCc2ccc(O)c(c2)OC
+Analogue 14,-10.118,0,-67.57,COc1cc(sc1O)/C=C\C=C/C(=O)CCc2ccc(O)c(c2)OC
+Analogue 2,-9.866,0,-70.07,O=c1[nH]cc(cc1OC)CCC(=O)/C=C\C=C/c2cc(OC)c(O)cc2

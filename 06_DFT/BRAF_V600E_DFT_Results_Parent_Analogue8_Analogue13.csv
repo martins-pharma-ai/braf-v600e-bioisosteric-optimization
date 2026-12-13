@@ -1,0 +1,4 @@
+Compound,Total_energy_Hartree,Aqueous_energy_Hartree,Solvation_energy_Kj/mol,Dipole_moment_Debye,HOMO_eV,LUMO_eV,HOMO_LUMO_gap_eV,Ionization_energy_est_eV,Electron_affinity_est_eV,Electronegativity_eV,Chemical_potential_eV,Chemical_hardness_eV,Chemical_softness_eV_inverse,Electrophilicity_index_eV
+Parent lead,-1189.54509,-1189.55722,-34.48,1.21,-5.49,-2.02,3.47,5.49,2.02,3.755,-3.755,1.735,0.576,4.063
+Analogue 8,-1221.63597,-1221.6542,-42.87,3.07,-5.51,-2.01,3.5,5.51,2.01,3.76,-3.76,1.75,0.571,4.039
+Analogue 13,-1510.28309,-1510.30447,-56.14,6.47,-5.03,-2,3.03,5.03,2,3.515,-3.515,1.515,0.66,4.078
